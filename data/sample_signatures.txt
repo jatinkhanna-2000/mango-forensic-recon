@@ -1,0 +1,9 @@
+# Paste 2-3 REAL Solana transaction signatures here, one per line (blank lines and '#' comments are ignored).
+#
+# Where to get them:
+#   1. Run sql/mango_exploit_window.sql on Dune (Solana engine) and copy values from the `tx_id` column, or
+#   2. Open the Mango v3 program on Solscan
+#      (mv3ekLzLbnVPNxjSKvqBpU3ZeZXPQdEC3bp5MDEBG68), filter to 2022-10-11 22:00-22:55 UTC, copy signatures.
+#
+# Suggested picks: one USDC deposit, one perp order/settle tx, one withdrawal.
+# No signatures are shipped in this repo on purpose: verify everything from chain data yourself.

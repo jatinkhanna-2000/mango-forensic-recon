@@ -1,0 +1,112 @@
+{
+  "_comment": "SYNTHETIC unit-test fixture. Not a real transaction; names and values are invented.",
+  "slot": 123456789,
+  "blockTime": 1665527400,
+  "transaction": {
+    "message": {
+      "accountKeys": [
+        {
+          "pubkey": "FixtureSigner1111111111111111111111111111111",
+          "signer": true,
+          "writable": true
+        },
+        {
+          "pubkey": "FixtureTokenAcctA11111111111111111111111111",
+          "signer": false,
+          "writable": true
+        },
+        {
+          "pubkey": "FixtureTokenAcctB11111111111111111111111111",
+          "signer": false,
+          "writable": true
+        },
+        {
+          "pubkey": "FixtureTokenAcctNew111111111111111111111111",
+          "signer": false,
+          "writable": true
+        }
+      ]
+    }
+  },
+  "meta": {
+    "err": null,
+    "fee": 5000,
+    "loadedAddresses": {
+      "writable": [
+        "FixtureLoadedAcct1111111111111111111111111"
+      ],
+      "readonly": []
+    },
+    "preTokenBalances": [
+      {
+        "accountIndex": 1,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "owner": "OwnerA",
+        "uiTokenAmount": {
+          "amount": "5000000000",
+          "decimals": 6,
+          "uiAmountString": "5000.0"
+        }
+      },
+      {
+        "accountIndex": 2,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "owner": "OwnerB",
+        "uiTokenAmount": {
+          "amount": "1000000",
+          "decimals": 6,
+          "uiAmountString": "1.0"
+        }
+      }
+    ],
+    "postTokenBalances": [
+      {
+        "accountIndex": 1,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "owner": "OwnerA",
+        "uiTokenAmount": {
+          "amount": "2500000000",
+          "decimals": 6,
+          "uiAmountString": "2500.0"
+        }
+      },
+      {
+        "accountIndex": 2,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "owner": "OwnerB",
+        "uiTokenAmount": {
+          "amount": "1000000",
+          "decimals": 6,
+          "uiAmountString": "1.0"
+        }
+      },
+      {
+        "accountIndex": 3,
+        "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+        "owner": "OwnerC",
+        "uiTokenAmount": {
+          "amount": "2500000000",
+          "decimals": 6,
+          "uiAmountString": "2500.0"
+        }
+      },
+      {
+        "accountIndex": 4,
+        "mint": "OtherMint111",
+        "owner": "OwnerD",
+        "uiTokenAmount": {
+          "amount": "1500000000",
+          "decimals": 9,
+          "uiAmountString": "1.5"
+        }
+      }
+    ],
+    "logMessages": [
+      "Program mv3ekLzLbnVPNxjSKvqBpU3ZeZXPQdEC3bp5MDEBG68 invoke [1]",
+      "Program log: Mango: Deposit",
+      "Program log: mango-log",
+      "Program TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA invoke [2]",
+      "Program mv3ekLzLbnVPNxjSKvqBpU3ZeZXPQdEC3bp5MDEBG68 success"
+    ]
+  }
+}

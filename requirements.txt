@@ -1,0 +1,4 @@
+# Runtime is stdlib-only. DuckDB is optional (tx_timeline table + --duckdb export).
+duckdb>=1.0
+# Dev
+pytest>=8
